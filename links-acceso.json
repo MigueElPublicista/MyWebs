@@ -1,0 +1,23 @@
+{
+  "name": "Links de Acceso Rápido · Meta · TikTok · Hotmart",
+  "short_name": "Links Rápidos",
+  "description": "Links directos a las herramientas de Meta, TikTok y Hotmart, ordenados y con Nº guía.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f5f7",
+  "theme_color": "#1d6bf0",
+  "icons": [
+    {
+      "src": "https://cdn.jsdelivr.net/gh/MigueElPublicista/MyWebs@main/open-graph_1200x1200.png",
+      "sizes": "1200x1200",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://cdn.jsdelivr.net/gh/MigueElPublicista/MyWebs@main/open-graph_1200x1200.png",
+      "sizes": "1200x1200",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
