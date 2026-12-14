@@ -1,0 +1,23 @@
+{
+  "name": "Checklist del team",
+  "short_name": "Checklist",
+  "description": "Checklist grupal en vivo: tareas, resumen por persona y reuniones del team.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f5f7",
+  "theme_color": "#1d6bf0",
+  "icons": [
+    {
+      "src": "https://cdn.jsdelivr.net/gh/MigueElPublicista/MyWebs@main/open-graph_1200x1200.jpg",
+      "sizes": "1200x1200",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "https://cdn.jsdelivr.net/gh/MigueElPublicista/MyWebs@main/open-graph_1200x1200.jpg",
+      "sizes": "1200x1200",
+      "type": "image/jpeg",
+      "purpose": "maskable"
+    }
+  ]
+}
